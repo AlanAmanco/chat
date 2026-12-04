@@ -1,16 +1,31 @@
-# chat
+# Chat (Flutter)
 
-A new Flutter project.
+App de chat em Flutter, **em andamento**. Projeto de estudos de 2024.
+A parte de autenticação está pronta; a tela da conversa ainda é só um esqueleto.
 
-## Getting Started
+## O que já funciona
 
-This project is a starting point for a Flutter application.
+- **Tela de login e cadastro** na mesma página, alternando entre "Entrar" e "Cadastrar".
+- **Validação dos campos:** nome com pelo menos 5 caracteres, e-mail válido e senha com pelo menos 6.
+- **Foto de perfil** escolhida da galeria (`image_picker`); sem foto, usa um avatar padrão.
+- **Serviço de autenticação simulado** (`AuthMockService`): guarda os usuários na memória e avisa a tela por um `Stream`, que decide entre carregando, login ou chat.
 
-A few resources to get you started if this is your first Flutter project:
+## Organização (`lib/`)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- `pages/`: telas (carregando, login/cadastro, chat) e a que escolhe entre elas.
+- `components/`: formulário de autenticação e seletor de foto.
+- `core/models` e `core/services/auth`: dados do formulário, a interface `AuthService` e a versão simulada.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Próximos passos
+
+- Trocar o serviço simulado por um real (por exemplo, Firebase Authentication).
+- Construir a tela de mensagens.
+
+## Como rodar
+
+```bash
+flutter pub get
+flutter run
+```
+
+Precisa do Flutter 3.16 ou mais novo (Dart 3.2.5 ou mais, como pede o `pubspec.yaml`).

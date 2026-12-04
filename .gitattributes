@@ -1,0 +1,8 @@
+# Pastas de plataforma que o Flutter gera: não contam na linguagem do repositório no GitHub
+# (sem isto, o GitHub mostra o projeto como C++ por causa dos arquivos de Windows e Linux).
+android/** linguist-vendored
+ios/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+windows/** linguist-vendored
+web/** linguist-vendored
